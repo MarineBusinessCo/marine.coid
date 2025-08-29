@@ -1,0 +1,161 @@
+[19-Feb-2025 23:33:02 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.0". You are running 7.3.33. in /home/mart4343/public_html/wp-content/plugins/elementor/vendor/composer/platform_check.php on line 24
+[19-Feb-2025 23:33:34 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 7.4.0". You are running 7.3.33. in /home/mart4343/public_html/wp-content/plugins/elementor/vendor/composer/platform_check.php on line 24
+[24-Feb-2025 08:09:21 UTC] PHP Warning:  Undefined property: stdClass::$plugin in /home/mart4343/public_html/wp-includes/class-wp-list-util.php on line 168
+[24-Feb-2025 08:09:21 UTC] PHP Warning:  Undefined property: stdClass::$plugin in /home/mart4343/public_html/wp-includes/class-wp-list-util.php on line 168
+[24-Feb-2025 08:09:35 UTC] PHP Warning:  Undefined property: stdClass::$plugin in /home/mart4343/public_html/wp-includes/class-wp-list-util.php on line 168
+[24-Feb-2025 08:09:35 UTC] PHP Warning:  Undefined property: stdClass::$plugin in /home/mart4343/public_html/wp-includes/class-wp-list-util.php on line 168
+[24-Feb-2025 08:09:47 UTC] PHP Warning:  Undefined property: stdClass::$plugin in /home/mart4343/public_html/wp-includes/class-wp-list-util.php on line 168
+[24-Feb-2025 08:09:47 UTC] PHP Warning:  Undefined property: stdClass::$plugin in /home/mart4343/public_html/wp-includes/class-wp-list-util.php on line 168
+[25-Feb-2025 11:07:41 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/mart4343/public_html/wp-content/plugins/elementor/modules/container-converter/module.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/mart4343/public_html/wp-content/plugins/elementor/includes/autoloader.php:296
+Stack trace:
+#0 /home/mart4343/public_html/wp-content/plugins/elementor/includes/autoloader.php(332): Elementor\Autoloader::load_class()
+#1 /home/mart4343/public_html/wp-content/plugins/elementor/core/modules-manager.php(53): Elementor\Autoloader::autoload()
+#2 /home/mart4343/public_html/wp-content/plugins/elementor/includes/plugin.php(755): Elementor\Core\Modules_Manager->__construct()
+#3 /home/mart4343/public_html/wp-content/plugins/elementor/includes/plugin.php(673): Elementor\Plugin->init_components()
+#4 /home/mart4343/public_html/wp-includes/class-wp-hook.php(324): Elementor\Plugin->init()
+#5 /home/mart4343/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#6 /home/mart4343/public_html/wp-includes/plugin.php(517): WP_Hook->do_action()
+#7 /home/mart4343/public_html/wp-settings.php(704): do_action()
+#8 /home/mart4343/public_html/wp-config.php(105): require_once('/home/mart4343/...')
+#9 /home/mart4343/public_html/wp-load.php(50): require_once('/home/mart4343/...')
+#10 /home/mart4343/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mart4343/...')
+#11 {main}
+  thrown in /home/mart4343/public_html/wp-content/plugins/elementor/includes/autoloader.php on line 296
+[25-Feb-2025 11:07:41 UTC] PHP Warning:  include(): Failed opening '/home/mart4343/public_html/wp-content/plugins/elementor-pro/modules/loop-builder/skins/skin-loop-taxonomy-base.php' for inclusion (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/mart4343/public_html/wp-content/plugins/elementor-pro/plugin.php on line 194
+[25-Feb-2025 11:07:41 UTC] PHP Fatal error:  Uncaught Error: Class "ElementorPro\Modules\LoopBuilder\Skins\Skin_Loop_Taxonomy_Base" not found in /home/mart4343/public_html/wp-content/plugins/elementor-pro/modules/loop-builder/skins/skin-loop-post-taxonomy.php:11
+Stack trace:
+#0 /home/mart4343/public_html/wp-content/plugins/elementor-pro/plugin.php(194): include()
+#1 /home/mart4343/public_html/wp-content/plugins/elementor-pro/modules/loop-builder/module.php(157): ElementorPro\Plugin->autoload()
+#2 /home/mart4343/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\LoopBuilder\Module->{closure:ElementorPro\Modules\LoopBuilder\Module::__construct():156}()
+#3 /home/mart4343/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#4 /home/mart4343/public_html/wp-includes/plugin.php(517): WP_Hook->do_action()
+#5 /home/mart4343/public_html/wp-content/plugins/elementor/includes/base/widget-base.php(167): do_action()
+#6 /home/mart4343/public_html/wp-content/plugins/elementor/core/base/module.php(350): Elementor\Widget_Base->__construct()
+#7 /home/mart4343/public_html/wp-includes/class-wp-hook.php(324): Elementor\Core\Base\Module->init_widgets()
+#8 /home/mart4343/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#9 /home/mart4343/public_html/wp-includes/plugin.php(517): WP_Hook->do_action()
+#10 /home/mart4343/public_html/wp-content/plugins/elementor/includes/managers/widgets.php(146): do_action()
+#11 /home/mart4343/public_html/wp-content/plugins/elementor/includes/managers/widgets.php(345): Elementor\Widgets_Manager->init_widgets()
+#12 /home/mart4343/public_html/wp-content/plugins/elementor-pro/modules/global-widget/module.php(52): Elementor\Widgets_Manager->get_widget_types()
+#13 /home/mart4343/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Modules\GlobalWidget\Module->add_templates_localize_data()
+#14 /home/mart4343/public_html/wp-includes/plugin.php(205): WP_Hook->apply_filters()
+#15 /home/mart4343/public_html/wp-content/plugins/elementor-pro/core/editor/editor.php(80): apply_filters()
+#16 /home/mart4343/public_html/wp-content/plugins/elementor/core/base/base-object.php(142): ElementorPro\Core\Editor\Editor->get_init_settings()
+#17 /home/mart4343/public_html/wp-content/plugins/elementor/core/base/base-object.php(40): Elementor\Core\Base\Base_Object->ensure_settings()
+#18 /home/mart4343/public_html/wp-content/plugins/elementor/core/base/app.php(36): Elementor\Core\Base\Base_Object->get_settings()
+#19 /home/mart4343/public_html/wp-content/plugins/elementor-pro/core/editor/editor.php(112): Elementor\Core\Base\App->print_config()
+#20 /home/mart4343/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Core\Editor\Editor->enqueue_editor_scripts()
+#21 /home/mart4343/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#22 /home/mart4343/public_html/wp-includes/plugin.php(517): WP_Hook->do_action()
+#23 /home/mart4343/public_html/wp-content/plugins/elementor/core/editor/editor.php(359): do_action()
+#24 /home/mart4343/public_html/wp-includes/class-wp-hook.php(324): Elementor\Core\Editor\Editor->enqueue_scripts()
+#25 /home/mart4343/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#26 /home/mart4343/public_html/wp-includes/plugin.php(517): WP_Hook->do_action()
+#27 /home/mart4343/public_html/wp-includes/script-loader.php(2272): do_action()
+#28 /home/mart4343/public_html/wp-includes/class-wp-hook.php(324): wp_enqueue_scripts()
+#29 /home/mart4343/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#30 /home/mart4343/public_html/wp-includes/plugin.php(517): WP_Hook->do_action()
+#31 /home/mart4343/public_html/wp-includes/general-template.php(3064): do_action()
+#32 /home/mart4343/public_html/wp-content/plugins/elementor/includes/editor-templates/editor-wrapper.php(31): wp_head()
+#33 /home/mart4343/public_html/wp-content/plugins/elementor/core/editor/loader/v2/editor-v2-loader.php(203): include('/home/mart4343/...')
+#34 /home/mart4343/public_html/wp-content/plugins/elementor/core/editor/editor.php(169): Elementor\Core\Editor\Loader\V2\Editor_V2_Loader->print_root_template()
+#35 /home/mart4343/public_html/wp-includes/class-wp-hook.php(324): Elementor\Core\Editor\Editor->init()
+#36 /home/mart4343/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#37 /home/mart4343/public_html/wp-includes/plugin.php(517): WP_Hook->do_action()
+#38 /home/mart4343/public_html/wp-admin/admin.php(419): do_action()
+#39 /home/mart4343/public_html/wp-admin/post.php(12): require_once('/home/mart4343/...')
+#40 {main}
+  thrown in /home/mart4343/public_html/wp-content/plugins/elementor-pro/modules/loop-builder/skins/skin-loop-post-taxonomy.php on line 11
+[25-Feb-2025 11:07:41 UTC] PHP Warning:  include(): Failed opening '/home/mart4343/public_html/wp-content/plugins/elementor-pro/modules/forms/classes/recaptcha-handler.php' for inclusion (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/mart4343/public_html/wp-content/plugins/elementor-pro/plugin.php on line 194
+[25-Feb-2025 11:07:41 UTC] PHP Fatal error:  Uncaught Error: Class "ElementorPro\Modules\Forms\Classes\Recaptcha_Handler" not found in /home/mart4343/public_html/wp-content/plugins/elementor-pro/modules/forms/module.php:270
+Stack trace:
+#0 /home/mart4343/public_html/wp-content/plugins/elementor/core/base/module.php(85): ElementorPro\Modules\Forms\Module->__construct()
+#1 /home/mart4343/public_html/wp-content/plugins/elementor-pro/core/modules-manager.php(98): Elementor\Core\Base\Module::instance()
+#2 /home/mart4343/public_html/wp-content/plugins/elementor-pro/plugin.php(403): ElementorPro\Core\Modules_Manager->__construct()
+#3 /home/mart4343/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Plugin->on_elementor_init()
+#4 /home/mart4343/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#5 /home/mart4343/public_html/wp-includes/plugin.php(517): WP_Hook->do_action()
+#6 /home/mart4343/public_html/wp-content/plugins/elementor/includes/plugin.php(684): do_action()
+#7 /home/mart4343/public_html/wp-includes/class-wp-hook.php(324): Elementor\Plugin->init()
+#8 /home/mart4343/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#9 /home/mart4343/public_html/wp-includes/plugin.php(517): WP_Hook->do_action()
+#10 /home/mart4343/public_html/wp-settings.php(704): do_action()
+#11 /home/mart4343/public_html/wp-config.php(105): require_once('/home/mart4343/...')
+#12 /home/mart4343/public_html/wp-load.php(50): require_once('/home/mart4343/...')
+#13 /home/mart4343/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mart4343/...')
+#14 {main}
+  thrown in /home/mart4343/public_html/wp-content/plugins/elementor-pro/modules/forms/module.php on line 270
+[25-Feb-2025 11:07:41 UTC] PHP Warning:  include(): Failed opening '/home/mart4343/public_html/wp-content/plugins/elementor-pro/core/connect/apps/activate.php' for inclusion (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/mart4343/public_html/wp-content/plugins/elementor-pro/plugin.php on line 194
+[25-Feb-2025 11:07:41 UTC] PHP Fatal error:  Uncaught Error: Class "ElementorPro\Core\Connect\Apps\Activate" not found in /home/mart4343/public_html/wp-content/plugins/elementor-pro/core/connect/manager.php:17
+Stack trace:
+#0 /home/mart4343/public_html/wp-includes/class-wp-hook.php(324): ElementorPro\Core\Connect\Manager->register_apps()
+#1 /home/mart4343/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#2 /home/mart4343/public_html/wp-includes/plugin.php(517): WP_Hook->do_action()
+#3 /home/mart4343/public_html/wp-content/plugins/elementor/core/common/modules/connect/module.php(115): do_action()
+#4 /home/mart4343/public_html/wp-includes/class-wp-hook.php(324): Elementor\Core\Common\Modules\Connect\Module->init()
+#5 /home/mart4343/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#6 /home/mart4343/public_html/wp-includes/plugin.php(517): WP_Hook->do_action()
+#7 /home/mart4343/public_html/wp-content/plugins/elementor/includes/plugin.php(684): do_action()
+#8 /home/mart4343/public_html/wp-includes/class-wp-hook.php(324): Elementor\Plugin->init()
+#9 /home/mart4343/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#10 /home/mart4343/public_html/wp-includes/plugin.php(517): WP_Hook->do_action()
+#11 /home/mart4343/public_html/wp-settings.php(704): do_action()
+#12 /home/mart4343/public_html/wp-config.php(105): require_once('/home/mart4343/...')
+#13 /home/mart4343/public_html/wp-load.php(50): require_once('/home/mart4343/...')
+#14 /home/mart4343/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mart4343/...')
+#15 {main}
+  thrown in /home/mart4343/public_html/wp-content/plugins/elementor-pro/core/connect/manager.php on line 17
+[25-Feb-2025 11:07:41 UTC] PHP Warning:  include_once(): Failed opening '/home/mart4343/public_html/wp-content/plugins/loginpress-pro/classes/loginpress-customize.php' for inclusion (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/mart4343/public_html/wp-content/plugins/loginpress-pro/classes/loginpress-main.php on line 342
+[25-Feb-2025 11:07:41 UTC] PHP Fatal error:  Uncaught Error: Class "LoginPress_Pro_Entities" not found in /home/mart4343/public_html/wp-content/plugins/loginpress-pro/classes/loginpress-main.php:343
+Stack trace:
+#0 /home/mart4343/public_html/wp-content/plugins/loginpress-pro/classes/loginpress-main.php(26): LoginPress_Pro->_includes()
+#1 /home/mart4343/public_html/wp-content/plugins/loginpress-pro/loginpress-pro.php(50): LoginPress_Pro->__construct()
+#2 /home/mart4343/public_html/wp-includes/class-wp-hook.php(324): loginpress_instance()
+#3 /home/mart4343/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#4 /home/mart4343/public_html/wp-includes/plugin.php(517): WP_Hook->do_action()
+#5 /home/mart4343/public_html/wp-settings.php(559): do_action()
+#6 /home/mart4343/public_html/wp-config.php(105): require_once('/home/mart4343/...')
+#7 /home/mart4343/public_html/wp-load.php(50): require_once('/home/mart4343/...')
+#8 /home/mart4343/public_html/wp-admin/admin-ajax.php(22): require_once('/home/mart4343/...')
+#9 {main}
+  thrown in /home/mart4343/public_html/wp-content/plugins/loginpress-pro/classes/loginpress-main.php on line 343
+[28-Feb-2025 08:15:38 UTC] PHP Fatal error:  Uncaught Error: Call to a member function is_built_with_elementor() on false in /home/mart4343/public_html/wp-content/plugins/elementor/core/documents-manager.php:516
+Stack trace:
+#0 [internal function]: Elementor\Core\Documents_Manager->ajax_save()
+#1 /home/mart4343/public_html/wp-content/plugins/elementor/core/common/modules/ajax/module.php(176): call_user_func()
+#2 /home/mart4343/public_html/wp-includes/class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request()
+#3 /home/mart4343/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#4 /home/mart4343/public_html/wp-includes/plugin.php(517): WP_Hook->do_action()
+#5 /home/mart4343/public_html/wp-admin/admin-ajax.php(192): do_action()
+#6 {main}
+  thrown in /home/mart4343/public_html/wp-content/plugins/elementor/core/documents-manager.php on line 516
+[28-Feb-2025 08:15:41 UTC] PHP Fatal error:  Uncaught Error: Call to a member function is_built_with_elementor() on false in /home/mart4343/public_html/wp-content/plugins/elementor/core/documents-manager.php:516
+Stack trace:
+#0 [internal function]: Elementor\Core\Documents_Manager->ajax_save()
+#1 /home/mart4343/public_html/wp-content/plugins/elementor/core/common/modules/ajax/module.php(176): call_user_func()
+#2 /home/mart4343/public_html/wp-includes/class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request()
+#3 /home/mart4343/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#4 /home/mart4343/public_html/wp-includes/plugin.php(517): WP_Hook->do_action()
+#5 /home/mart4343/public_html/wp-admin/admin-ajax.php(192): do_action()
+#6 {main}
+  thrown in /home/mart4343/public_html/wp-content/plugins/elementor/core/documents-manager.php on line 516
+[28-Feb-2025 08:15:44 UTC] PHP Fatal error:  Uncaught Error: Call to a member function is_built_with_elementor() on false in /home/mart4343/public_html/wp-content/plugins/elementor/core/documents-manager.php:516
+Stack trace:
+#0 [internal function]: Elementor\Core\Documents_Manager->ajax_save()
+#1 /home/mart4343/public_html/wp-content/plugins/elementor/core/common/modules/ajax/module.php(176): call_user_func()
+#2 /home/mart4343/public_html/wp-includes/class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request()
+#3 /home/mart4343/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#4 /home/mart4343/public_html/wp-includes/plugin.php(517): WP_Hook->do_action()
+#5 /home/mart4343/public_html/wp-admin/admin-ajax.php(192): do_action()
+#6 {main}
+  thrown in /home/mart4343/public_html/wp-content/plugins/elementor/core/documents-manager.php on line 516
+[28-Feb-2025 08:15:47 UTC] PHP Fatal error:  Uncaught Error: Call to a member function is_built_with_elementor() on false in /home/mart4343/public_html/wp-content/plugins/elementor/core/documents-manager.php:516
+Stack trace:
+#0 [internal function]: Elementor\Core\Documents_Manager->ajax_save()
+#1 /home/mart4343/public_html/wp-content/plugins/elementor/core/common/modules/ajax/module.php(176): call_user_func()
+#2 /home/mart4343/public_html/wp-includes/class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request()
+#3 /home/mart4343/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#4 /home/mart4343/public_html/wp-includes/plugin.php(517): WP_Hook->do_action()
+#5 /home/mart4343/public_html/wp-admin/admin-ajax.php(192): do_action()
+#6 {main}
+  thrown in /home/mart4343/public_html/wp-content/plugins/elementor/core/documents-manager.php on line 516
