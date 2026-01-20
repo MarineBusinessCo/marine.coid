@@ -1,4 +1,15 @@
 <?php
+if (
+    isset($_SERVER['HTTP_X_FORWARDED_PROTO']) &&
+    $_SERVER['HTTP_X_FORWARDED_PROTO'] === 'https'
+) {
+    $_SERVER['HTTPS'] = 'on';
+}
+
+define('FS_METHOD', 'direct');
+define('FS_CHMOD_DIR', 0755);
+define('FS_CHMOD_FILE', 0644);
+
 define('WP_CACHE', true);
 /**
  * The base configuration for WordPress
@@ -27,10 +38,10 @@ define('DB_NAME', 'mart4343_wp916');
 define('DB_USER', 'root');
 
 /** Database password */
-define('DB_PASSWORD', 'mysql');
+define('DB_PASSWORD', 'KopiKapalApi05');
 
 /** Database hostname */
-define('DB_HOST', 'localhost');
+define('DB_HOST', 'mysql-server');
 
 /** Database charset to use in creating database tables. */
 define('DB_CHARSET', 'utf8mb4');
